@@ -248,6 +248,7 @@ This repository contains leetcode problems and solutions
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rcypankaj/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/rcypankaj/Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0268-missing-number](https://github.com/rcypankaj/Leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/rcypankaj/Leetcode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/rcypankaj/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0493-reverse-pairs](https://github.com/rcypankaj/Leetcode/tree/master/0493-reverse-pairs) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/rcypankaj/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -963,4 +964,8 @@ This repository contains leetcode problems and solutions
 |  |
 | ------- |
 | [2029-stone-game-ix](https://github.com/rcypankaj/Leetcode/tree/master/2029-stone-game-ix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rcypankaj/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
