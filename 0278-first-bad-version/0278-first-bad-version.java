@@ -3,22 +3,19 @@
 
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
-        // for (int i = 1; i <= n; i++) {
-        //     if (this.isBadVersion(i)) return i;
-        // }
-        int si = 1, ei = n;
-        while (si <= ei) {
-            int mid = si +(ei -si)/2;
+        int low = 1, high = n;
+        int ans = -1;
+
+        while (low <= high) {
+            int mid = low +(high -low)/2;
             boolean isMidBadVersion = this.isBadVersion(mid);
             if (isMidBadVersion) {
-                if (mid == 1 || !this.isBadVersion(mid-1)) return mid;
-                else {
-                    ei = mid-1;
-                }
+                ans = mid;
+                high = mid-1;
             } else {
-                si = mid+1;
+                low = mid+1;
             }
         }
-        return -1;
+        return ans;
     }
 }
