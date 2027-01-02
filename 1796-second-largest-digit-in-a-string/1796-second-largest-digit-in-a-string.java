@@ -13,7 +13,6 @@ class Solution {
             char currChar = s.charAt(i);
             if (!Character.isDigit(currChar)) continue;
             int num = Character.getNumericValue(currChar);
-            System.out.println(num+" "+max+" "+secMax);
 
             if (num < max && num != secMax && num > secMax) {
                 secMax = num;
