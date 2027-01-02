@@ -14,7 +14,7 @@ class Solution {
             if (!Character.isDigit(currChar)) continue;
             int num = Character.getNumericValue(currChar);
 
-            if (num < max && num != secMax && num > secMax) {
+            if (num < max && num > secMax) {
                 secMax = num;
             }
         }
